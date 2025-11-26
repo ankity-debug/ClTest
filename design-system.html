@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apex Design System</title>
+    <link rel="stylesheet" href="design-system.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="ds-header">
+        <div class="ds-container">
+            <div class="ds-header-content">
+                <div class="ds-logo">
+                    <div class="ds-logo-icon"></div>
+                    <h1>Apex Design System</h1>
+                </div>
+                <nav class="ds-nav">
+                    <a href="#foundation" class="ds-nav-link">Foundation</a>
+                    <a href="#atoms" class="ds-nav-link">Atoms</a>
+                    <a href="#molecules" class="ds-nav-link">Molecules</a>
+                    <a href="#organisms" class="ds-nav-link">Organisms</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="ds-hero">
+        <div class="ds-container">
+            <div class="ds-hero-content">
+                <span class="ds-badge">Design System v1.0</span>
+                <h2 class="ds-hero-title">Build Better<br>Experiences</h2>
+                <p class="ds-hero-subtitle">A comprehensive design system built on atomic design principles.<br>From atoms to organisms, everything you need to create consistent interfaces.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Foundation Section -->
+    <section id="foundation" class="ds-section">
+        <div class="ds-container">
+            <div class="ds-section-header">
+                <h2 class="ds-section-title">Foundation</h2>
+                <p class="ds-section-description">Core design tokens that power the entire system</p>
+            </div>
+
+            <!-- Colors -->
+            <div class="ds-subsection">
+                <h3 class="ds-subsection-title">Colors</h3>
+                <div class="ds-color-grid">
+                    <div class="ds-color-item">
+                        <div class="ds-color-swatch" style="background: #0f0f0f;"></div>
+                        <div class="ds-color-info">
+                            <span class="ds-color-name">Background</span>
+                            <span class="ds-color-value">#0f0f0f</span>
+                        </div>
+                    </div>
+                    <div class="ds-color-item">
+                        <div class="ds-color-swatch" style="background: #1a1a1a;"></div>
+                        <div class="ds-color-info">
+                            <span class="ds-color-name">Surface</span>
+                            <span class="ds-color-value">#1a1a1a</span>
+                        </div>
+                    </div>
+                    <div class="ds-color-item">
+                        <div class="ds-color-swatch" style="background: #c5d5e4;"></div>
+                        <div class="ds-color-info">
+                            <span class="ds-color-name">Primary</span>
+                            <span class="ds-color-value">#c5d5e4</span>
+                        </div>
+                    </div>
+                    <div class="ds-color-item">
+                        <div class="ds-color-swatch" style="background: #2a2a2a;"></div>
+                        <div class="ds-color-info">
+                            <span class="ds-color-name">Secondary</span>
+                            <span class="ds-color-value">#2a2a2a</span>
+                        </div>
+                    </div>
+                    <div class="ds-color-item">
+                        <div class="ds-color-swatch" style="background: #e6b8d4;"></div>
+                        <div class="ds-color-info">
+                            <span class="ds-color-name">Accent</span>
+                            <span class="ds-color-value">#e6b8d4</span>
+                        </div>
+                    </div>
+                    <div class="ds-color-item">
+                        <div class="ds-color-swatch" style="background: #ffffff;"></div>
+                        <div class="ds-color-info">
+                            <span class="ds-color-name">Text Primary</span>
+                            <span class="ds-color-value">#ffffff</span>
+                        </div>
+                    </div>
+                    <div class="ds-color-item">
+                        <div class="ds-color-swatch" style="background: #a0a0a0;"></div>
+                        <div class="ds-color-info">
+                            <span class="ds-color-name">Text Secondary</span>
+                            <span class="ds-color-value">#a0a0a0</span>
+                        </div>
+                    </div>
+                    <div class="ds-color-item">
+                        <div class="ds-color-swatch" style="background: #606060;"></div>
+                        <div class="ds-color-info">
+                            <span class="ds-color-name">Text Muted</span>
+                            <span class="ds-color-value">#606060</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Typography -->
+            <div class="ds-subsection">
+                <h3 class="ds-subsection-title">Typography</h3>
+                <div class="ds-type-grid">
+                    <div class="ds-type-example">
+                        <div class="ds-type-display-1">Display Large</div>
+                        <span class="ds-type-specs">72px / Bold / -2px</span>
+                    </div>
+                    <div class="ds-type-example">
+                        <div class="ds-type-display-2">Display Medium</div>
+                        <span class="ds-type-specs">56px / Bold / -1.5px</span>
+                    </div>
+                    <div class="ds-type-example">
+                        <div class="ds-type-heading-1">Heading 1</div>
+                        <span class="ds-type-specs">48px / Semibold / -1px</span>
+                    </div>
+                    <div class="ds-type-example">
+                        <div class="ds-type-heading-2">Heading 2</div>
+                        <span class="ds-type-specs">36px / Semibold / -0.5px</span>
+                    </div>
+                    <div class="ds-type-example">
+                        <div class="ds-type-heading-3">Heading 3</div>
+                        <span class="ds-type-specs">24px / Semibold</span>
+                    </div>
+                    <div class="ds-type-example">
+                        <div class="ds-type-body-large">Body Large</div>
+                        <span class="ds-type-specs">18px / Regular</span>
+                    </div>
+                    <div class="ds-type-example">
+                        <div class="ds-type-body">Body</div>
+                        <span class="ds-type-specs">16px / Regular</span>
+                    </div>
+                    <div class="ds-type-example">
+                        <div class="ds-type-body-small">Body Small</div>
+                        <span class="ds-type-specs">14px / Regular</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Spacing -->
+            <div class="ds-subsection">
+                <h3 class="ds-subsection-title">Spacing Scale</h3>
+                <div class="ds-spacing-grid">
+                    <div class="ds-spacing-item">
+                        <div class="ds-spacing-visual" style="width: 4px;"></div>
+                        <span class="ds-spacing-label">4px</span>
+                    </div>
+                    <div class="ds-spacing-item">
+                        <div class="ds-spacing-visual" style="width: 8px;"></div>
+                        <span class="ds-spacing-label">8px</span>
+                    </div>
+                    <div class="ds-spacing-item">
+                        <div class="ds-spacing-visual" style="width: 12px;"></div>
+                        <span class="ds-spacing-label">12px</span>
+                    </div>
+                    <div class="ds-spacing-item">
+                        <div class="ds-spacing-visual" style="width: 16px;"></div>
+                        <span class="ds-spacing-label">16px</span>
+                    </div>
+                    <div class="ds-spacing-item">
+                        <div class="ds-spacing-visual" style="width: 24px;"></div>
+                        <span class="ds-spacing-label">24px</span>
+                    </div>
+                    <div class="ds-spacing-item">
+                        <div class="ds-spacing-visual" style="width: 32px;"></div>
+                        <span class="ds-spacing-label">32px</span>
+                    </div>
+                    <div class="ds-spacing-item">
+                        <div class="ds-spacing-visual" style="width: 48px;"></div>
+                        <span class="ds-spacing-label">48px</span>
+                    </div>
+                    <div class="ds-spacing-item">
+                        <div class="ds-spacing-visual" style="width: 64px;"></div>
+                        <span class="ds-spacing-label">64px</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Atoms Section -->
+    <section id="atoms" class="ds-section">
+        <div class="ds-container">
+            <div class="ds-section-header">
+                <h2 class="ds-section-title">Atoms</h2>
+                <p class="ds-section-description">Basic building blocks that can't be broken down further</p>
+            </div>
+
+            <!-- Buttons -->
+            <div class="ds-subsection">
+                <h3 class="ds-subsection-title">Buttons</h3>
+                <div class="ds-component-showcase">
+                    <div class="ds-component-row">
+                        <button class="ds-btn ds-btn-primary">Primary Button</button>
+                        <button class="ds-btn ds-btn-secondary">Secondary Button</button>
+                        <button class="ds-btn ds-btn-outline">Outline Button</button>
+                        <button class="ds-btn ds-btn-ghost">Ghost Button</button>
+                    </div>
+                    <div class="ds-component-row">
+                        <button class="ds-btn ds-btn-primary ds-btn-sm">Small</button>
+                        <button class="ds-btn ds-btn-primary ds-btn-md">Medium</button>
+                        <button class="ds-btn ds-btn-primary ds-btn-lg">Large</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Inputs -->
+            <div class="ds-subsection">
+                <h3 class="ds-subsection-title">Input Fields</h3>
+                <div class="ds-component-showcase">
+                    <div class="ds-component-row" style="max-width: 500px;">
+                        <input type="text" class="ds-input" placeholder="Enter text...">
+                    </div>
+                    <div class="ds-component-row" style="max-width: 500px;">
+                        <input type="text" class="ds-input ds-input-error" placeholder="Error state" value="Invalid input">
+                    </div>
+                    <div class="ds-component-row" style="max-width: 500px;">
+                        <input type="text" class="ds-input" placeholder="Disabled" disabled>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Badges -->
+            <div class="ds-subsection">
+                <h3 class="ds-subsection-title">Badges</h3>
+                <div class="ds-component-showcase">
+                    <div class="ds-component-row">
+                        <span class="ds-badge">Default</span>
+                        <span class="ds-badge ds-badge-primary">Primary</span>
+                        <span class="ds-badge ds-badge-success">Success</span>
+                        <span class="ds-badge ds-badge-warning">Warning</span>
+                        <span class="ds-badge ds-badge-error">Error</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Icons -->
+            <div class="ds-subsection">
+                <h3 class="ds-subsection-title">Icon Buttons</h3>
+                <div class="ds-component-showcase">
+                    <div class="ds-component-row">
+                        <button class="ds-icon-btn">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M10 5V15M5 10H15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </button>
+                        <button class="ds-icon-btn">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M15 8L10 13L5 8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                        <button class="ds-icon-btn">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <circle cx="10" cy="10" r="7" stroke="currentColor" stroke-width="2"/>
+                                <path d="M10 6V10L13 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Molecules Section -->
+    <section id="molecules" class="ds-section">
+        <div class="ds-container">
+            <div class="ds-section-header">
+                <h2 class="ds-section-title">Molecules</h2>
+                <p class="ds-section-description">Simple components built from atoms working together</p>
+            </div>
+
+            <!-- Stat Cards -->
+            <div class="ds-subsection">
+                <h3 class="ds-subsection-title">Stat Cards</h3>
+                <div class="ds-stat-grid">
+                    <div class="ds-stat-card ds-stat-card-primary">
+                        <div class="ds-stat-header">
+                            <span class="ds-stat-label">Traffic source</span>
+                            <button class="ds-icon-btn ds-icon-btn-sm">
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                    <rect x="3" y="3" width="10" height="10" rx="1" stroke="currentColor" stroke-width="1.5"/>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="ds-stat-value">1,231</div>
+                        <div class="ds-stat-chart">
+                            <div class="ds-bar-chart">
+                                <div class="ds-bar" style="height: 30%"></div>
+                                <div class="ds-bar" style="height: 50%"></div>
+                                <div class="ds-bar" style="height: 70%"></div>
+                                <div class="ds-bar" style="height: 85%"></div>
+                                <div class="ds-bar" style="height: 100%"></div>
+                                <div class="ds-bar" style="height: 75%"></div>
+                                <div class="ds-bar" style="height: 60%"></div>
+                                <div class="ds-bar" style="height: 40%"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="ds-stat-card ds-stat-card-dark">
+                        <div class="ds-stat-header">
+                            <span class="ds-stat-label">Country stats</span>
+                        </div>
+                        <div class="ds-stat-list">
+                            <div class="ds-stat-row">
+                                <span>United States</span>
+                                <span class="ds-stat-number">38k</span>
+                            </div>
+                            <div class="ds-stat-row">
+                                <span>India</span>
+                                <span class="ds-stat-number">6.4k</span>
+                            </div>
+                            <div class="ds-stat-row">
+                                <span>Canada</span>
+                                <span class="ds-stat-number">4.2k</span>
+                            </div>
+                        </div>
+                        <button class="ds-btn ds-btn-ghost ds-btn-sm" style="width: 100%; margin-top: 12px;">View all countries</button>
+                    </div>
+
+                    <div class="ds-stat-card ds-stat-card-accent">
+                        <div class="ds-stat-header">
+                            <span class="ds-stat-label">Ads clicks</span>
+                        </div>
+                        <div class="ds-stat-value">+247%</div>
+                        <div class="ds-stat-chart">
+                            <div class="ds-dot-chart">
+                                <div class="ds-dot" style="height: 20%"></div>
+                                <div class="ds-dot" style="height: 30%"></div>
+                                <div class="ds-dot" style="height: 45%"></div>
+                                <div class="ds-dot" style="height: 60%"></div>
+                                <div class="ds-dot" style="height: 70%"></div>
+                                <div class="ds-dot" style="height: 85%"></div>
+                                <div class="ds-dot" style="height: 100%"></div>
+                                <div class="ds-dot" style="height: 90%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Form Groups -->
+            <div class="ds-subsection">
+                <h3 class="ds-subsection-title">Form Groups</h3>
+                <div class="ds-component-showcase">
+                    <div class="ds-form-group">
+                        <label class="ds-label">Email address</label>
+                        <input type="email" class="ds-input" placeholder="you@example.com">
+                        <span class="ds-helper-text">We'll never share your email</span>
+                    </div>
+                    <div class="ds-form-group">
+                        <label class="ds-label">Password</label>
+                        <input type="password" class="ds-input" placeholder="Enter password">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Metric Cards -->
+            <div class="ds-subsection">
+                <h3 class="ds-subsection-title">Metric Display</h3>
+                <div class="ds-metric-grid">
+                    <div class="ds-metric-card">
+                        <span class="ds-metric-label">Visitors this month</span>
+                        <div class="ds-metric-value">+65.5%</div>
+                    </div>
+                    <div class="ds-metric-card">
+                        <span class="ds-metric-label">Facebook ad conversions</span>
+                        <div class="ds-metric-value">459</div>
+                    </div>
+                    <div class="ds-metric-card">
+                        <span class="ds-metric-label">Predicted gender</span>
+                        <div class="ds-gender-split">
+                            <div class="ds-gender-item">
+                                <span class="ds-gender-value">32%</span>
+                                <span class="ds-gender-label">male</span>
+                            </div>
+                            <div class="ds-gender-item">
+                                <span class="ds-gender-value">68%</span>
+                                <span class="ds-gender-label">female</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Organisms Section -->
+    <section id="organisms" class="ds-section">
+        <div class="ds-container">
+            <div class="ds-section-header">
+                <h2 class="ds-section-title">Organisms</h2>
+                <p class="ds-section-description">Complex components built from molecules and atoms</p>
+            </div>
+
+            <!-- Dashboard Grid -->
+            <div class="ds-subsection">
+                <h3 class="ds-subsection-title">Analytics Dashboard</h3>
+                <div class="ds-dashboard-grid">
+                    <!-- Large stat card -->
+                    <div class="ds-stat-card ds-stat-card-primary" style="grid-column: span 1;">
+                        <div class="ds-stat-header">
+                            <span class="ds-stat-label">Traffic source</span>
+                            <button class="ds-icon-btn ds-icon-btn-sm">
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                    <rect x="3" y="3" width="10" height="10" rx="1" stroke="currentColor" stroke-width="1.5"/>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="ds-stat-value">1,231</div>
+                        <div class="ds-stat-chart">
+                            <div class="ds-bar-chart">
+                                <div class="ds-bar" style="height: 30%"></div>
+                                <div class="ds-bar" style="height: 50%"></div>
+                                <div class="ds-bar" style="height: 70%"></div>
+                                <div class="ds-bar" style="height: 85%"></div>
+                                <div class="ds-bar" style="height: 100%"></div>
+                                <div class="ds-bar" style="height: 75%"></div>
+                                <div class="ds-bar" style="height: 60%"></div>
+                                <div class="ds-bar" style="height: 40%"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Country stats -->
+                    <div class="ds-stat-card ds-stat-card-dark" style="grid-column: span 1;">
+                        <div class="ds-stat-header">
+                            <span class="ds-stat-label">Country stats</span>
+                        </div>
+                        <div class="ds-stat-list">
+                            <div class="ds-stat-row">
+                                <span>United States</span>
+                                <span class="ds-stat-number">38k</span>
+                            </div>
+                            <div class="ds-stat-row">
+                                <span>India</span>
+                                <span class="ds-stat-number">6.4k</span>
+                            </div>
+                            <div class="ds-stat-row">
+                                <span>Canada</span>
+                                <span class="ds-stat-number">4.2k</span>
+                            </div>
+                        </div>
+                        <button class="ds-btn ds-btn-ghost ds-btn-sm" style="width: 100%; margin-top: 12px;">View all countries</button>
+                    </div>
+
+                    <!-- Platform stats -->
+                    <div class="ds-stat-card ds-stat-card-dark" style="grid-column: span 1; grid-row: span 1;">
+                        <div class="ds-stat-header">
+                            <span class="ds-stat-label">Instagram - the most traffic platform</span>
+                        </div>
+                        <div class="ds-stat-value" style="margin-top: auto;">+139%</div>
+                        <div class="ds-sparkline"></div>
+                    </div>
+
+                    <!-- Visitors metric -->
+                    <div class="ds-metric-card" style="grid-column: span 1;">
+                        <span class="ds-metric-label">Visitors this month</span>
+                        <div class="ds-metric-value">+65.5%</div>
+                        <div class="ds-mini-chart">
+                            <div class="ds-mini-bar" style="height: 60%"></div>
+                            <div class="ds-mini-bar" style="height: 100%"></div>
+                        </div>
+                    </div>
+
+                    <!-- Gender stats -->
+                    <div class="ds-stat-card ds-stat-card-dark" style="grid-column: span 1;">
+                        <div class="ds-stat-header">
+                            <span class="ds-stat-label">Predicted gender of clients</span>
+                        </div>
+                        <div class="ds-gender-split" style="margin-top: auto;">
+                            <div class="ds-gender-item">
+                                <span class="ds-gender-value">32%</span>
+                                <span class="ds-gender-label">male</span>
+                            </div>
+                            <div class="ds-gender-item">
+                                <span class="ds-gender-value">68%</span>
+                                <span class="ds-gender-label">female</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Ads clicks -->
+                    <div class="ds-stat-card ds-stat-card-accent" style="grid-column: span 1;">
+                        <div class="ds-stat-header">
+                            <span class="ds-stat-label">Ads clicks</span>
+                        </div>
+                        <div class="ds-stat-value">+247%</div>
+                        <div class="ds-stat-chart">
+                            <div class="ds-dot-chart">
+                                <div class="ds-dot" style="height: 20%"></div>
+                                <div class="ds-dot" style="height: 30%"></div>
+                                <div class="ds-dot" style="height: 45%"></div>
+                                <div class="ds-dot" style="height: 60%"></div>
+                                <div class="ds-dot" style="height: 70%"></div>
+                                <div class="ds-dot" style="height: 85%"></div>
+                                <div class="ds-dot" style="height: 100%"></div>
+                                <div class="ds-dot" style="height: 90%"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Conversions -->
+                    <div class="ds-metric-card" style="grid-column: span 1;">
+                        <span class="ds-metric-label">Facebook ad website conversions</span>
+                        <div class="ds-metric-value">459</div>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" style="margin-top: 8px;">
+                            <path d="M5 10L10 5L15 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="ds-footer">
+        <div class="ds-container">
+            <div class="ds-footer-content">
+                <p>Apex Design System v1.0 - Built with atomic design principles</p>
+                <p class="ds-footer-note">Foundation → Atoms → Molecules → Organisms</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

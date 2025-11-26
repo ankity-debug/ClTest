@@ -1,0 +1,946 @@
+/* ========================================
+   APEX DESIGN SYSTEM
+   Based on Analytics Dashboard Visual Language
+   ======================================== */
+
+/* ========================================
+   1. DESIGN TOKENS
+   ======================================== */
+:root {
+    /* Colors - Dark Theme */
+    --color-bg-primary: #0f0f0f;
+    --color-bg-secondary: #1a1a1a;
+    --color-surface-light: #c5d5e4;
+    --color-surface-dark: #2a2a2a;
+    --color-surface-accent: #e6b8d4;
+
+    /* Text Colors */
+    --color-text-primary: #ffffff;
+    --color-text-secondary: #a0a0a0;
+    --color-text-muted: #606060;
+    --color-text-on-light: #1a1a1a;
+
+    /* State Colors */
+    --color-success: #10b981;
+    --color-warning: #f59e0b;
+    --color-error: #ef4444;
+
+    /* Borders & Dividers */
+    --color-border: rgba(255, 255, 255, 0.1);
+    --color-border-light: rgba(255, 255, 255, 0.05);
+
+    /* Typography */
+    --font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+    /* Spacing Scale */
+    --space-1: 4px;
+    --space-2: 8px;
+    --space-3: 12px;
+    --space-4: 16px;
+    --space-5: 24px;
+    --space-6: 32px;
+    --space-7: 48px;
+    --space-8: 64px;
+
+    /* Border Radius */
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 16px;
+    --radius-xl: 24px;
+    --radius-full: 9999px;
+
+    /* Shadows */
+    --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+}
+
+/* ========================================
+   2. RESET & BASE STYLES
+   ======================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-family);
+    background-color: var(--color-bg-primary);
+    color: var(--color-text-primary);
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* ========================================
+   3. TYPOGRAPHY ATOMS
+   ======================================== */
+.ds-type-display-1 {
+    font-size: 72px;
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -2px;
+    color: var(--color-text-primary);
+}
+
+.ds-type-display-2 {
+    font-size: 56px;
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -1.5px;
+    color: var(--color-text-primary);
+}
+
+.ds-type-heading-1 {
+    font-size: 48px;
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: -1px;
+    color: var(--color-text-primary);
+}
+
+.ds-type-heading-2 {
+    font-size: 36px;
+    font-weight: 600;
+    line-height: 1.3;
+    letter-spacing: -0.5px;
+    color: var(--color-text-primary);
+}
+
+.ds-type-heading-3 {
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: var(--color-text-primary);
+}
+
+.ds-type-body-large {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.6;
+    color: var(--color-text-secondary);
+}
+
+.ds-type-body {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.6;
+    color: var(--color-text-secondary);
+}
+
+.ds-type-body-small {
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.5;
+    color: var(--color-text-secondary);
+}
+
+/* ========================================
+   4. BUTTON ATOMS
+   ======================================== */
+.ds-btn {
+    font-family: var(--font-family);
+    font-size: 15px;
+    font-weight: 500;
+    padding: 12px 24px;
+    border-radius: var(--radius-sm);
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    white-space: nowrap;
+}
+
+.ds-btn:hover {
+    transform: translateY(-1px);
+}
+
+.ds-btn:active {
+    transform: translateY(0);
+}
+
+.ds-btn-primary {
+    background: var(--color-surface-light);
+    color: var(--color-text-on-light);
+}
+
+.ds-btn-primary:hover {
+    background: #d5e5f4;
+}
+
+.ds-btn-secondary {
+    background: var(--color-surface-dark);
+    color: var(--color-text-primary);
+}
+
+.ds-btn-secondary:hover {
+    background: #3a3a3a;
+}
+
+.ds-btn-outline {
+    background: transparent;
+    border: 1px solid var(--color-border);
+    color: var(--color-text-primary);
+}
+
+.ds-btn-outline:hover {
+    background: rgba(255, 255, 255, 0.05);
+    border-color: var(--color-border);
+}
+
+.ds-btn-ghost {
+    background: transparent;
+    color: var(--color-text-secondary);
+    border: 1px solid transparent;
+}
+
+.ds-btn-ghost:hover {
+    background: rgba(255, 255, 255, 0.05);
+    color: var(--color-text-primary);
+    border-color: var(--color-border-light);
+}
+
+/* Button Sizes */
+.ds-btn-sm {
+    padding: 8px 16px;
+    font-size: 13px;
+}
+
+.ds-btn-md {
+    padding: 12px 24px;
+    font-size: 15px;
+}
+
+.ds-btn-lg {
+    padding: 16px 32px;
+    font-size: 16px;
+}
+
+/* Icon Buttons */
+.ds-icon-btn {
+    width: 40px;
+    height: 40px;
+    border-radius: var(--radius-sm);
+    background: var(--color-surface-dark);
+    border: 1px solid var(--color-border);
+    color: var(--color-text-secondary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.ds-icon-btn:hover {
+    background: #3a3a3a;
+    color: var(--color-text-primary);
+    transform: translateY(-1px);
+}
+
+.ds-icon-btn-sm {
+    width: 28px;
+    height: 28px;
+}
+
+/* ========================================
+   5. INPUT ATOMS
+   ======================================== */
+.ds-input {
+    width: 100%;
+    padding: 12px 16px;
+    font-family: var(--font-family);
+    font-size: 15px;
+    background: var(--color-surface-dark);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    color: var(--color-text-primary);
+    transition: all 0.2s ease;
+}
+
+.ds-input::placeholder {
+    color: var(--color-text-muted);
+}
+
+.ds-input:focus {
+    outline: none;
+    border-color: var(--color-surface-light);
+    background: #2f2f2f;
+}
+
+.ds-input:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.ds-input-error {
+    border-color: var(--color-error);
+}
+
+/* ========================================
+   6. BADGE ATOMS
+   ======================================== */
+.ds-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 12px;
+    font-size: 12px;
+    font-weight: 600;
+    border-radius: var(--radius-full);
+    background: rgba(255, 255, 255, 0.1);
+    color: var(--color-text-primary);
+    border: 1px solid var(--color-border);
+}
+
+.ds-badge-primary {
+    background: rgba(197, 213, 228, 0.15);
+    color: var(--color-surface-light);
+    border-color: rgba(197, 213, 228, 0.3);
+}
+
+.ds-badge-success {
+    background: rgba(16, 185, 129, 0.15);
+    color: var(--color-success);
+    border-color: rgba(16, 185, 129, 0.3);
+}
+
+.ds-badge-warning {
+    background: rgba(245, 158, 11, 0.15);
+    color: var(--color-warning);
+    border-color: rgba(245, 158, 11, 0.3);
+}
+
+.ds-badge-error {
+    background: rgba(239, 68, 68, 0.15);
+    color: var(--color-error);
+    border-color: rgba(239, 68, 68, 0.3);
+}
+
+/* ========================================
+   7. LAYOUT COMPONENTS
+   ======================================== */
+.ds-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 var(--space-6);
+}
+
+.ds-section {
+    padding: var(--space-8) 0;
+}
+
+.ds-subsection {
+    margin-top: var(--space-7);
+}
+
+.ds-subsection:first-child {
+    margin-top: 0;
+}
+
+/* ========================================
+   8. HEADER
+   ======================================== */
+.ds-header {
+    border-bottom: 1px solid var(--color-border-light);
+    padding: var(--space-5) 0;
+    background: rgba(15, 15, 15, 0.8);
+    backdrop-filter: blur(10px);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.ds-header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.ds-logo {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+}
+
+.ds-logo h1 {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--color-text-primary);
+}
+
+.ds-logo-icon {
+    width: 32px;
+    height: 32px;
+    background: linear-gradient(135deg, var(--color-surface-light), var(--color-surface-accent));
+    border-radius: var(--radius-sm);
+}
+
+.ds-nav {
+    display: flex;
+    gap: var(--space-6);
+}
+
+.ds-nav-link {
+    color: var(--color-text-secondary);
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.ds-nav-link:hover {
+    color: var(--color-text-primary);
+}
+
+/* ========================================
+   9. HERO SECTION
+   ======================================== */
+.ds-hero {
+    padding: var(--space-8) 0;
+    text-align: center;
+}
+
+.ds-hero-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.ds-hero-title {
+    font-size: 72px;
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -2px;
+    margin: var(--space-5) 0;
+    background: linear-gradient(180deg, #ffffff 0%, #808080 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.ds-hero-subtitle {
+    font-size: 18px;
+    color: var(--color-text-secondary);
+    line-height: 1.7;
+    margin-top: var(--space-4);
+}
+
+/* ========================================
+   10. SECTION HEADERS
+   ======================================== */
+.ds-section-header {
+    margin-bottom: var(--space-7);
+}
+
+.ds-section-title {
+    font-size: 36px;
+    font-weight: 600;
+    letter-spacing: -0.5px;
+    margin-bottom: var(--space-3);
+}
+
+.ds-section-description {
+    font-size: 16px;
+    color: var(--color-text-secondary);
+}
+
+.ds-subsection-title {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: var(--space-5);
+    color: var(--color-text-primary);
+}
+
+/* ========================================
+   11. FOUNDATION DISPLAYS
+   ======================================== */
+.ds-color-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: var(--space-4);
+}
+
+.ds-color-item {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+}
+
+.ds-color-swatch {
+    height: 100px;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--color-border);
+}
+
+.ds-color-info {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-1);
+}
+
+.ds-color-name {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--color-text-primary);
+}
+
+.ds-color-value {
+    font-size: 13px;
+    font-family: monospace;
+    color: var(--color-text-muted);
+}
+
+/* Typography Grid */
+.ds-type-grid {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-6);
+}
+
+.ds-type-example {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+    padding: var(--space-5);
+    background: var(--color-surface-dark);
+    border-radius: var(--radius-md);
+    border: 1px solid var(--color-border);
+}
+
+.ds-type-specs {
+    font-size: 13px;
+    font-family: monospace;
+    color: var(--color-text-muted);
+}
+
+/* Spacing Grid */
+.ds-spacing-grid {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+}
+
+.ds-spacing-item {
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+}
+
+.ds-spacing-visual {
+    height: 40px;
+    background: var(--color-surface-light);
+    border-radius: var(--radius-sm);
+}
+
+.ds-spacing-label {
+    font-size: 14px;
+    font-family: monospace;
+    color: var(--color-text-secondary);
+}
+
+/* ========================================
+   12. COMPONENT SHOWCASE
+   ======================================== */
+.ds-component-showcase {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-5);
+    padding: var(--space-6);
+    background: var(--color-surface-dark);
+    border-radius: var(--radius-md);
+    border: 1px solid var(--color-border);
+}
+
+.ds-component-row {
+    display: flex;
+    gap: var(--space-4);
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+/* ========================================
+   13. STAT CARD MOLECULES
+   ======================================== */
+.ds-stat-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: var(--space-5);
+}
+
+.ds-stat-card {
+    padding: var(--space-5);
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--color-border);
+    display: flex;
+    flex-direction: column;
+    min-height: 280px;
+}
+
+.ds-stat-card-primary {
+    background: var(--color-surface-light);
+    color: var(--color-text-on-light);
+}
+
+.ds-stat-card-primary .ds-stat-label,
+.ds-stat-card-primary .ds-stat-value,
+.ds-stat-card-primary button {
+    color: var(--color-text-on-light);
+}
+
+.ds-stat-card-dark {
+    background: var(--color-surface-dark);
+}
+
+.ds-stat-card-accent {
+    background: var(--color-surface-accent);
+    color: var(--color-text-on-light);
+}
+
+.ds-stat-card-accent .ds-stat-label,
+.ds-stat-card-accent .ds-stat-value {
+    color: var(--color-text-on-light);
+}
+
+.ds-stat-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: var(--space-4);
+}
+
+.ds-stat-label {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--color-text-secondary);
+}
+
+.ds-stat-value {
+    font-size: 48px;
+    font-weight: 700;
+    letter-spacing: -1px;
+    margin-bottom: var(--space-5);
+}
+
+.ds-stat-chart {
+    margin-top: auto;
+}
+
+/* Bar Chart */
+.ds-bar-chart {
+    display: flex;
+    align-items: flex-end;
+    gap: 6px;
+    height: 80px;
+}
+
+.ds-bar {
+    flex: 1;
+    background: currentColor;
+    opacity: 0.8;
+    border-radius: 4px 4px 0 0;
+    transition: all 0.3s ease;
+}
+
+.ds-stat-card-primary .ds-bar {
+    background: var(--color-text-on-light);
+}
+
+.ds-bar:hover {
+    opacity: 1;
+}
+
+/* Dot Chart */
+.ds-dot-chart {
+    display: flex;
+    align-items: flex-end;
+    gap: 8px;
+    height: 80px;
+}
+
+.ds-dot {
+    flex: 1;
+    background: currentColor;
+    opacity: 0.6;
+    border-radius: var(--radius-full);
+    transition: all 0.3s ease;
+}
+
+.ds-stat-card-accent .ds-dot {
+    background: var(--color-text-on-light);
+}
+
+.ds-dot:hover {
+    opacity: 1;
+}
+
+/* Stat List */
+.ds-stat-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+    margin-top: var(--space-4);
+}
+
+.ds-stat-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+    color: var(--color-text-secondary);
+}
+
+.ds-stat-number {
+    font-weight: 600;
+    color: var(--color-text-primary);
+}
+
+/* ========================================
+   14. FORM GROUP MOLECULES
+   ======================================== */
+.ds-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+    max-width: 400px;
+}
+
+.ds-label {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--color-text-primary);
+}
+
+.ds-helper-text {
+    font-size: 13px;
+    color: var(--color-text-muted);
+}
+
+/* ========================================
+   15. METRIC CARDS
+   ======================================== */
+.ds-metric-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: var(--space-5);
+}
+
+.ds-metric-card {
+    padding: var(--space-5);
+    background: var(--color-surface-dark);
+    border-radius: var(--radius-md);
+    border: 1px solid var(--color-border);
+    display: flex;
+    flex-direction: column;
+}
+
+.ds-metric-label {
+    font-size: 14px;
+    color: var(--color-text-secondary);
+    margin-bottom: var(--space-3);
+}
+
+.ds-metric-value {
+    font-size: 36px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    color: var(--color-text-primary);
+}
+
+.ds-gender-split {
+    display: flex;
+    gap: var(--space-6);
+    margin-top: var(--space-4);
+}
+
+.ds-gender-item {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-1);
+}
+
+.ds-gender-value {
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--color-text-primary);
+}
+
+.ds-gender-label {
+    font-size: 13px;
+    color: var(--color-text-muted);
+}
+
+/* ========================================
+   16. DASHBOARD ORGANISM
+   ======================================== */
+.ds-dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-5);
+}
+
+.ds-sparkline {
+    width: 100%;
+    height: 30px;
+    margin-top: var(--space-3);
+    background: linear-gradient(90deg,
+        transparent 0%,
+        transparent 20%,
+        rgba(255, 255, 255, 0.1) 40%,
+        rgba(255, 255, 255, 0.15) 60%,
+        rgba(255, 255, 255, 0.2) 80%,
+        rgba(255, 255, 255, 0.25) 100%
+    );
+    border-radius: var(--radius-sm);
+}
+
+.ds-mini-chart {
+    display: flex;
+    gap: var(--space-2);
+    align-items: flex-end;
+    height: 40px;
+    margin-top: var(--space-3);
+}
+
+.ds-mini-bar {
+    flex: 1;
+    background: var(--color-surface-light);
+    border-radius: 4px 4px 0 0;
+    opacity: 0.6;
+}
+
+/* ========================================
+   17. FOOTER
+   ======================================== */
+.ds-footer {
+    border-top: 1px solid var(--color-border-light);
+    padding: var(--space-7) 0;
+    margin-top: var(--space-8);
+}
+
+.ds-footer-content {
+    text-align: center;
+}
+
+.ds-footer-content p {
+    color: var(--color-text-secondary);
+    font-size: 14px;
+    margin-bottom: var(--space-2);
+}
+
+.ds-footer-note {
+    color: var(--color-text-muted);
+    font-size: 13px;
+}
+
+/* ========================================
+   18. RESPONSIVE DESIGN
+   ======================================== */
+@media (max-width: 1024px) {
+    .ds-dashboard-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .ds-hero-title {
+        font-size: 56px;
+    }
+}
+
+@media (max-width: 768px) {
+    .ds-nav {
+        display: none;
+    }
+
+    .ds-hero-title {
+        font-size: 40px;
+    }
+
+    .ds-type-display-1 {
+        font-size: 48px;
+    }
+
+    .ds-type-display-2 {
+        font-size: 36px;
+    }
+
+    .ds-dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .ds-stat-grid,
+    .ds-metric-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .ds-hero-title {
+        font-size: 32px;
+    }
+
+    .ds-component-row {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .ds-gender-split {
+        gap: var(--space-4);
+    }
+}
+
+/* ========================================
+   19. UTILITIES
+   ======================================== */
+.ds-scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+.ds-scrollbar-hide::-webkit-scrollbar {
+    display: none;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--color-bg-primary);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--color-surface-dark);
+    border-radius: var(--radius-sm);
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #3a3a3a;
+}
+
+/* Selection */
+::selection {
+    background: rgba(197, 213, 228, 0.3);
+    color: var(--color-text-primary);
+}
+
+/* ========================================
+   20. ANIMATIONS
+   ======================================== */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.ds-animate-in {
+    animation: fadeIn 0.5s ease forwards;
+}
